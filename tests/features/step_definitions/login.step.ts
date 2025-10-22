@@ -7,9 +7,7 @@ import { Targets } from '../../../e2e-screenplay/targets/UIElements';
 
 let page: Page;
 let actor: Actor;
-let browser: any;
-//martha cambio
-
+let browser: any; 
 Before(async function () {
     browser = await chromium.launch({ headless: false });
     const context = await browser.newContext();
